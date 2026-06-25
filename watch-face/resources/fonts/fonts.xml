@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <font id="TimeFont" filename="TimeFont.fnt" antialias="false"/>
+    <font id="DateFont" filename="DateFont.fnt" antialias="false"/>
+</resources>

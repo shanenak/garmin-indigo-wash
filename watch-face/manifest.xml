@@ -1,0 +1,15 @@
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="ea498725-c3cf-4d29-9ede-43e20f9040a1" name="@Strings.AppName" launcherIcon="@Drawables.LauncherIcon" entry="IndigoWashApp" type="watchface" minApiLevel="3.4.0">
+        <iq:products>
+            <iq:product id="fr265s"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="SensorHistory"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels>
+        </iq:barrels>
+    </iq:application>
+</iq:manifest>

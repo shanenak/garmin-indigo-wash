@@ -1,0 +1,11 @@
+# Connect IQ / Monkey C build artifacts
+bin/
+*.prg
+*.prg.debug.xml
+*.iq
+
+# macOS
+.DS_Store
+
+# Local Claude Code settings
+.claude/settings.local.json
